@@ -106,32 +106,6 @@ figures/            all figures used above
 docs/               project proposal, gap analysis, results analysis
 ```
 
-## How to reproduce
-
-**Training (stages 1–3).** Run on Kaggle with GPU T4 ×2. Each stage notebook writes the code in `src/` and installs
-`procgen==0.10.7` in a separate Python 3.10 environment, because procgen does not install on newer Python versions.
-Each later stage uses the previous stage's notebook output as its input.
-Approximate run times: stage 1 ≈ 4.4 h; stage 2 ≈ 9 h + 4.6 h; stage 3 runs evaluation only.
-
-**Analysis (no GPU).** From the repository root:
-
-```bash
-pip install -r requirements.txt   # analysis only needs numpy, pandas, scipy, statsmodels, matplotlib
-python analysis/make_table_by_k.py
-python analysis/make_table_per_run.py
-python analysis/make_trend_tests.py
-python analysis/make_summary_figure.py
-```
-
-## Model checkpoints
-
-The trained weights are **not** in this repository. Each checkpoint is about 108 MB, and GitHub rejects files
-over 100 MB. They are kept in the Kaggle notebook outputs:
-
-- Stage 1 (tok.pt, idm.pt): `<add Kaggle link>`
-- Stage 2 (lam_k*_s*.pt, dyn_k*_p0.pt, co_k6_s0.pt): `<add Kaggle link>`
-- Stage 3: `<add Kaggle link>`
-
 ## Reference
 
 Bruce, J., et al. (2024). *Genie: Generative Interactive Environments.* ICML 2024. arXiv:2402.15391.
