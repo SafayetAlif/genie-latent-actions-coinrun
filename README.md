@@ -22,7 +22,7 @@ and how do codebook size, controllability and code utilization influence this?
 | 2 | Latent action model sweep, k = 4, 6, 8, 12 × 3 seeds (12 runs); MaskGIT dynamics model per k; design checks (additive vs. prepend action, co-training, no dead-code restart) | [`stage2_lam_sweep_session1.ipynb`](notebooks/stage2_lam_sweep_session1.ipynb), [`stage2_lam_sweep_session2.ipynb`](notebooks/stage2_lam_sweep_session2.ipynb) | ✅ done (2 Kaggle sessions; session 1 hit the 9 h cap, session 2 finished the rest) |
 | 3 | Exploration, no training: balanced code→action mapping, labels needed, momentum check, code–action heatmaps | [`stage3_explore.ipynb`](notebooks/stage3_explore.ipynb) | ✅ done |
 | — | Cross-run statistical analysis and summary figure | [`analysis/`](analysis/) | ✅ done |
-| 4 | Follow-up analyses of what the codes encode | — | ⏳ planned |
+
 
 The notebooks are the **executed Kaggle versions with their outputs**, so the logs and results can be read
 on GitHub without re-running anything.
